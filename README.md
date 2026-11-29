@@ -1,6 +1,6 @@
 # darrenpogi
 darren very pogi
-Darren Timothy C. Larosa from 9-Lithum.
+Darren Timothy C. Larosa and Niño Joseph T. Fresco from 9 - Lithium
 part2 branchA test
 part2 branchB test
 
