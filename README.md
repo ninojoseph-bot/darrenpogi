@@ -6,7 +6,8 @@ part2 branchB test
 
 ## About
 | Who | Branch | About | 
-|ComSci, 9 - Lithium, Kyle M. Enorio
+| Niño | docs/about-team | Computer Science 3, 9-Lithium ||ComSci, 9 - Lithium, Kyle M. Enorio
+
 ## Members
 | Name | Role | GitHub Username |
 | Niño Joseph T. Fresco | Owner | [@ninojoseph-bot](https://github.com/ninojoseph-bot) |
