@@ -6,6 +6,7 @@ part2 branchB test
 
 ## About
 | Who | Branch | About | 
+| Niño | docs/about-team | Computer Science 3, 9-Lithium |
 
 ## Members
 | Name | Role | GitHub Username |
