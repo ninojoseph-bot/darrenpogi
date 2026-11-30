@@ -6,7 +6,7 @@ part2 branchB test
 
 ## About
 | Who | Branch | About | 
-| Niño | docs/about-team | Computer Science 3, 9-Lithium |
+| Niño | docs/about-team | Computer Science 3, 9-Lithium ||ComSci, 9 - Lithium, Kyle M. Enorio
 
 ## Members
 | Name | Role | GitHub Username |
