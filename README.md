@@ -18,6 +18,8 @@ part2 branchB test
 - **GitHub**
 - **Visual Studio Code**
 - **Google Chrome**
+## Meeting Schedule
+|Monday|Tuesday|
 
 ## Learning Goals
 -**Proper** Coding in Github
