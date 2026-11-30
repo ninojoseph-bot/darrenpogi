@@ -13,6 +13,9 @@ part2 branchB test
 | Niño Joseph T. Fresco | Owner | [@ninojoseph-bot](https://github.com/ninojoseph-bot) |
 | Darren Timothy C. Larosa | Collaborator | [@CutieJia](https://github.com/DTCLAROSA) |
 
+## Meeting Schedule
+|Monday|Tuesday|
+
 ## Learning Goals
 -**Proper** Coding in Github
 -**Understand** the functions in Github
