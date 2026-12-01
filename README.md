@@ -9,7 +9,7 @@
 - [Learning Goals](#learning-goals)
 
 ## About
-We are Grade 9-Lithium Students.
+This project is for CS3, taught by Kyle M. Enorio. We are Grade 9-Lithium Students.
 
 ## Members
 | Name | Role | GitHub Username |
