@@ -9,6 +9,7 @@
 - [Learning Goals](#learning-goals)
 
 ## About
+We are Grade 9-Lithium Students.
 
 ## Members
 | Name | Role | GitHub Username |
