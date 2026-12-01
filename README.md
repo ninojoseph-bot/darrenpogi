@@ -33,6 +33,6 @@ This project is for CS3, taught by Kyle M. Enorio. We are Grade 9-Lithium Studen
 - Developer B: dtclarosa30@src.pshs.edu.ph
 
 ## Learning Goals
--**Proper** Coding in Github
--**Understand** the functions in Github
--**Learn** more about coding
+- **Proper** Coding in Github
+- **Understand** the functions in Github
+- **Learn** more about coding
