@@ -1,8 +1,4 @@
 # darrenpogi
-darren very pogi
-test conflict nino joseph from 9-lithium
-part2 branchA test
-part2 branchB test
 
 ## Table of Contents
 - [About](#about)
