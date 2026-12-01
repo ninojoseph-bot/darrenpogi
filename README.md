@@ -9,6 +9,7 @@
 - [Learning Goals](#learning-goals)
 
 ## About
+This project is for CS3, taught by Kyle M. Enorio.
 
 ## Members
 | Name | Role | GitHub Username |
