@@ -29,8 +29,8 @@ part2 branchB test
 | Monday | Tuesday |
 
 ## Contact
-- Partner A: njtfresco30@src.pshs.edu.ph
-- Partner B: dtclarosa30@src.pshs.edu.ph
+- Developer A: njtfresco30@src.pshs.edu.ph
+- Developer B: dtclarosa30@src.pshs.edu.ph
 
 ## Learning Goals
 -**Proper** Coding in Github
