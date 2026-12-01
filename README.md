@@ -23,7 +23,10 @@ This project is for CS3, taught by Kyle M. Enorio. We are Grade 9-Lithium Studen
 - **Google Gemini**
   
 ## Meeting Schedule
-| Monday | Tuesday |
+| Day | Amount of Time |
+| :--- | :--- |
+| Monday & Tuesday | 10:25 - 11:15 (50 mins) |
+| Wednesday - Friday | 7:30 - 8:30 (1 hr) |
 
 ## Contact
 - Developer A: njtfresco30@src.pshs.edu.ph
